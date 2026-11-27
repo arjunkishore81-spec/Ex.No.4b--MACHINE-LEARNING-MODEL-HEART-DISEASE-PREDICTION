@@ -154,7 +154,13 @@ gb.fit(X_train, y_train)
 
 y_pred_gb = gb.predict(X_test)
 ```
- 
+## MODEL EVALUATION
+The models can be evaluated using:
+•	Accuracy 
+•	Precision 
+•	Recall 
+•	F1-score 
+•	Confusion Matr 
 ## Code
 from sklearn.metrics import (
     accuracy_score,
