@@ -151,7 +151,7 @@ gb = GradientBoostingClassifier(
 gb.fit(X_train, y_train)
 
 y_pred_gb = gb.predict(X_test)
-```
+
 ## MODEL EVALUATION
 The models can be evaluated using:
 •	Accuracy 
@@ -193,7 +193,6 @@ Comparison
 •	Higher Recall → Better identification of patients with heart disease. 
 •	Higher F1-score → Better balance between precision and recall. 
 For a medical prediction task, recall is particularly important because missing a patient who actually has the condition can be more concerning than generating an extra positive prediction.
-
 
 ## CONFUSION MATRIX
 from sklearn.metrics import confusion_matrix
